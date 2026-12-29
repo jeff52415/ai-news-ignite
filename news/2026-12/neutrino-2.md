@@ -29,7 +29,7 @@ Independent users have reported running the model and encountering loops, but th
 - [Neutrino-2 weights](https://huggingface.co/FermionResearch/Neutrino-2) (weights)
 - [Neutrino-2 draft head](https://huggingface.co/FermionResearch/Neutrino-2-Draft) (weights)
 - [Fermion technical release](https://www.fermionresearch.com/research/neutrino-2/) (technical report)
-- [Tom’s Hardware coverage](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrme-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops) (third-party reporting)
+- [Tom’s Hardware coverage](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops) (third-party reporting)
 
 ## Assessment
 
