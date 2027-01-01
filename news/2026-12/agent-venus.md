@@ -4,7 +4,7 @@
 **Release date:** 2026-12-23  
 **Area:** Agentic AI & Harnesses  
 **Primary source:** InclusionAI  
-**Availability:** Download the weights from Hugging Face. The 35B weights and tool repository use Apache-2.0; the 125B weights use Qwen Community License 1.0. ([huggingface.co](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B))
+**Availability:** Download the weights from Hugging Face. The 35B weights and tool repository use Apache-2.0; the 125B weights use Qwen Community License 1.0.  ([huggingface.co](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B))
 
 ## What Changed
 
